@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Goalwebsite</title>
+    <link rel="stylesheet" href="../css/tailwind.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main id="none" class="flex flex-col justify-center items-center gap-16">
+
+    <!--    responsive-header-->
+
+    <section id="responsive-header" class="duration-700 opacity-0 invisible">
+        <div class="flex flex-col gap-3.5 w-auto px-12 p-7 h-auto bg-gray-900 text-gray-300 fixed rounded-sm top-20 right-5 text-sm ">
+            <div class="flex items-center justify-center gap-2 text-gray-300 hover:text-blue-700">
+                <a href="#Home">Home</a>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M20.25 10a1.25 1.25 0 1 0-2.5 0zm-14 0a1.25 1.25 0 1 0-2.5 0zm13.866 2.884a1.25 1.25 0 0 0 1.768-1.768zM12 3l.884-.884a1.25 1.25 0 0 0-1.768 0zm-9.884 8.116a1.25 1.25 0 0 0 1.768 1.768zM7 22.25h10v-2.5H7zM20.25 19v-9h-2.5v9zm-14 0v-9h-2.5v9zm15.634-7.884l-9-9l-1.768 1.768l9 9zm-10.768-9l-9 9l1.768 1.768l9-9zM17 22.25A3.25 3.25 0 0 0 20.25 19h-2.5a.75.75 0 0 1-.75.75zm-10-2.5a.75.75 0 0 1-.75-.75h-2.5A3.25 3.25 0 0 0 7 22.25z"/></svg>
+            </div>
+            <div class="flex items-center justify-center gap-2 text-gray-300 hover:text-blue-700">
+                <a href="#About-us">About Us</a>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 512 512"><path fill="currentColor" fill-rule="evenodd" d="M256 42.667C138.18 42.667 42.667 138.179 42.667 256c0 117.82 95.513 213.334 213.333 213.334c117.822 0 213.334-95.513 213.334-213.334S373.822 42.667 256 42.667m0 384c-94.105 0-170.666-76.561-170.666-170.667S161.894 85.334 256 85.334c94.107 0 170.667 76.56 170.667 170.666S350.107 426.667 256 426.667m26.714-256c0 15.468-11.262 26.667-26.497 26.667c-15.851 0-26.837-11.2-26.837-26.963c0-15.15 11.283-26.37 26.837-26.37c15.235 0 26.497 11.22 26.497 26.666m-48 64h42.666v128h-42.666z"/></svg>
+            </div>
+            <div class="flex items-center justify-center gap-2 text-gray-300 hover:text-blue-700">
+                <a href="#portfolio">portfolio</a>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20"><path fill="currentColor" d="M4 5H.78c-.37 0-.74.32-.69.84l1.56 9.99S3.5 8.47 3.86 6.7c.11-.53.61-.7.98-.7H10s-.7-2.08-.77-2.31C9.11 3.25 8.89 3 8.45 3H5.14c-.36 0-.7.23-.8.64C4.25 4.04 4 5 4 5m4.88 0h-4s.42-1 .87-1h2.13c.48 0 1 1 1 1M2.67 16.25c-.31.47-.76.75-1.26.75h15.73c.54 0 .92-.31 1.03-.83c.44-2.19 1.68-8.44 1.68-8.44c.07-.5-.3-.73-.62-.73H16V5.53c0-.16-.26-.53-.66-.53h-3.76c-.52 0-.87.58-.87.58L10 7H5.59c-.32 0-.63.19-.69.5c0 0-1.59 6.7-1.72 7.33c-.07.37-.22.99-.51 1.42M15.38 7H11s.58-1 1.13-1h2.29c.71 0 .96 1 .96 1"/></svg>
+            </div>
+            <div class="flex items-center justify-center gap-2 text-gray-300 hover:text-blue-700">
+                <a href="#services">Services</a>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="m16.24 11.51l1.57-1.57l-3.75-3.75l-1.57 1.57l-4.14-4.13c-.78-.78-2.05-.78-2.83 0l-1.9 1.9c-.78.78-.78 2.05 0 2.83l4.13 4.13L3 17.25V21h3.75l4.76-4.76l4.13 4.13c.95.95 2.23.6 2.83 0l1.9-1.9c.78-.78.78-2.05 0-2.83zm-7.06-.44L5.04 6.94l1.89-1.9L8.2 6.31L7.02 7.5l1.41 1.41l1.19-1.19l1.45 1.45zm7.88 7.89l-4.13-4.13l1.9-1.9l1.45 1.45l-1.19 1.19l1.41 1.41l1.19-1.19l1.27 1.27zm3.65-11.92a.996.996 0 0 0 0-1.41l-2.34-2.34c-.47-.47-1.12-.29-1.41 0l-1.83 1.83l3.75 3.75z"/></svg>
+            </div>
+            <div class="flex items-center justify-center gap-2 text-gray-300 hover:text-blue-700">
+                <a href="#contact">contact</a>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M6 17c0-2 4-3.1 6-3.1s6 1.1 6 3.1v1H6m9-9a3 3 0 0 1-3 3a3 3 0 0 1-3-3a3 3 0 0 1 3-3a3 3 0 0 1 3 3M3 5v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2"/></svg>
+            </div>
+        </div>
+    </section>
+
+    <!--    sign in-->
+
+    <div id="sign-in" class="sign-in opacity-0 invisible duration-700 px-5 pt-12 pb-8 rounded-xl w-96 h-auto gap-7 flex flex-col items-center justify-around text-gray-100 fixed top-40 bg-black ">
+
+        <div onclick="signin()" class="absolute top-4 right-5 text-gray-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m18 6l-6 6m0 0l-6 6m6-6l6 6m-6-6L6 6"/></svg>
+        </div>
+
+        <div class="mb-3 mt-3 text-3xl font-bold">
+            <p>Sign in</p>
+        </div>
+
+        <div class="google flex items-center justify-center gap-2 rounded-full w-80 h-14 text-lg border border-gray-500">
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 48 48"><path fill="#ffc107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8c-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C12.955 4 4 12.955 4 24s8.955 20 20 20s20-8.955 20-20c0-1.341-.138-2.65-.389-3.917"/><path fill="#ff3d00" d="m6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C16.318 4 9.656 8.337 6.306 14.691"/><path fill="#4caf50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238A11.9 11.9 0 0 1 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44"/><path fill="#1976d2" d="M43.611 20.083H42V20H24v8h11.303a12.04 12.04 0 0 1-4.087 5.571l.003-.002l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917"/></svg>
+
+            <a href="#">Sign in with Google</a>
+        </div>
+
+        <div class="flex text-gray-300">
+            <div class="or mb-2.5 w-28 border-b border-gray-700"></div>
+            <p class="px-3">OR</p>
+            <div class="or mb-2.5 w-28 border-b border-gray-700"></div>
+        </div>
+
+        <div class="flex flex-col gap-5">
+            <a class="input1 flex items-center justify-right pl-7 text-gray-400 pl-1 rounded-full text-lg w-80 h-14 border border-gray-500"
+               href="#">Enter email address</a>
+
+            <a class="input2 flex items-center justify-center pl-1 rounded-full w-80 h-14 border bg-white text-black text-lg border-gray-500"
+               href="#">Continue</a>
+        </div>
+
+        <div class="feedback text-gray-400 text-lg mt-3">
+            <p>Feedback</p>
+        </div>
+
+    </div>
+
+    <!--    header-->
+
+    <header class="fixed top-0 z-index-2 w-screen bg-blue-900 px-10 py-4 flex items-center justify-between">
+        <!--        header left-->
+        <div class="flex items-center gap-10 justify-center">
+            <!--profile-->
+            <a href="#">
+
+                <div class="text-gray-400 flex items-center justify-center">
+                    <svg class="bg-black rounded-full" xmlns="http://www.w3.org/2000/svg" width="38" height="38"
+                         viewBox="0 0 16 16">
+                        <path fill="currentColor" d="M11 7c0 1.66-1.34 3-3 3S5 8.66 5 7s1.34-3 3-3s3 1.34 3 3"/>
+                        <path fill="currentColor" fill-rule="evenodd"
+                              d="M16 8c0 4.42-3.58 8-8 8s-8-3.58-8-8s3.58-8 8-8s8 3.58 8 8M4 13.75C4.16 13.484 5.71 11 7.99 11c2.27 0 3.83 2.49 3.99 2.75A6.98 6.98 0 0 0 14.99 8c0-3.87-3.13-7-7-7s-7 3.13-7 7c0 2.38 1.19 4.49 3.01 5.75"
+                              clip-rule="evenodd"/>
+                    </svg>
+                </div>
+
+            </a>
+            <!--a-->
+            <div class="header-a flex items-center justify-center gap-7 text-gray-300 text-sm ">
+                <a href="#Home">Home</a>
+                <a href="#About-us">About Us</a>
+                <a href="#portfolio">portfolio</a>
+                <a href="#services">Services</a>
+                <a href="#contact">contact</a>
+            </div>
+        </div>
+        <!--        header right-->
+        <div class="flex items-center gap-3">
+            <div onclick="signin()" class="flex gap-1 items-center justify-center text-white bg-black px-3 py-1.5 rounded-lg duration-1000 hover:bg-white hover:text-black">
+                <button>sign in</button>
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+                        <g fill="none" fill-rule="evenodd">
+                            <path d="M24 0v24H0V0zM12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"/>
+                            <path fill="currentColor"
+                                  d="M16.06 10.94a1.5 1.5 0 0 1 0 2.12l-5.656 5.658a1.5 1.5 0 1 1-2.121-2.122L12.879 12L8.283 7.404a1.5 1.5 0 0 1 2.12-2.122l5.658 5.657Z"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        <!--    svg-->
+            <div onclick="responsive_header()" class="hidden responsive-header-svg text-gray-300">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 6h14M5 12h14M5 18h14"/></svg>
+            </div>
+        </div>
+    </header>
+
+    <!--    Home-->
+
+    <section id="Home" class="section flex flex-col items-center justify-center gap-5 mt-12 border border-gray-300 shadow">
+        <!--    name-->
+        <div class="text-gray-700">
+            <h1 class="home-name font-bold text-7xl">Goalweb</h1>
+        </div>
+        <div class="flex gap-5 text-gray-500 text-sm">
+            <div class="home-button cursor-pointer duration-500 hover:bg-black hover:text-gray-100 p-1 rounded-sm">
+                <span>web developer</span>
+            </div>
+            <div class="home-button cursor-pointer duration-500 hover:bg-black hover:text-gray-100 p-1 rounded-sm">
+                <span>web designer</span>
+            </div>
+            <div class="home-button cursor-pointer duration-500 hover:bg-black hover:text-gray-100 p-1 rounded-sm">
+                <span>UI/UX designer</span>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="Home1" class="hidden Home-responsive flex flex-col items-center justify-center gap-5 mt-12 border border-gray-300 shadow">
+        <!--    name-->
+        <div class="text-gray-700">
+            <h1 class="home-name font-bold text-7xl">Goalweb</h1>
+        </div>
+        <div class="flex gap-5 text-gray-500 text-sm">
+            <div class="home-button cursor-pointer duration-500 hover:bg-black hover:text-gray-100 p-1 rounded-sm">
+                <span>web developer</span>
+            </div>
+            <div class="home-button cursor-pointer duration-500 hover:bg-black hover:text-gray-100 p-1 rounded-sm">
+                <span>web designer</span>
+            </div>
+            <div class="home-button cursor-pointer duration-500 hover:bg-black hover:text-gray-100 p-1 rounded-sm">
+                <span>UI/UX designer</span>
+            </div>
+        </div>
+    </section>
+
+    <!--    About us-->
+
+    <section id="About-us" class="flex flex-col items-center justify-center gap-10 py-10">
+        <!--top-->
+        <div class="top1 flex flex-col items-center justify-center gap-1 w-auto px-20">
+            <!--        top1-->
+            <div class="top11 flex flex-col items-center justify-center gap-3">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-700 underline">About Us</h2>
+                </div>
+                <div class="about-text1 text-center">
+                    <p class="text-gray-900">Our web design company with over 10 years of experience provides
+                        comprehensive and professional digital solutions for businesses.</p>
+                </div>
+            </div>
+            <!--        top2-->
+            <div class="top2 about-text2 flex flex-col items-center justify-center gap-3">
+                <div class="flex flex-col items-center justify-center text-gray-900">
+                    <p>Our mission is to provide web design services with global quality and in accordance with current</p>
+                    <br>
+                    <p>world standards that help businesses stay ahead in the competitive online space.</p>
+                </div>
+            </div>
+        </div>
+        <!--top button-->
+        <a href="#contact">
+            <div class="flex items-center justify-center p-1 rounded-sm bg-black text-white text-sm w-40 py-2 duration-500 hover:bg-gray-700">
+                <button>Request For project</button>
+            </div>
+        </a>
+        <!--middle-->
+        <div class="about-middle flex flex-col items-center justify-center gap-10">
+            <div class="flex flex-col items-center justify-center gap-1">
+                <h2 class="text-lg font-bold">Our Specialized Services</h2>
+                <p class="middle-text text-sm about-middle2">Utilizing the latest technologies and current world standards</p>
+            </div>
+
+            <div class="about-card flex items-center justify-center px-20 gap-5">
+                <!--    card1-->
+                <div class="div flex flex-col items-center justify-center gap-7 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                    <div>
+                        <svg class="bg-blue-600 p-3.5 rounded-lg shadow border border-gray-900"
+                             xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 16 16">
+                            <path fill="white"
+                                  d="M9.823 10.883a5.5 5.5 0 1 1 1.06-1.06l2.897 2.897a.75.75 0 1 1-1.06 1.06zM10.5 6.5a4 4 0 1 0-8 0a4 4 0 0 0 8 0"/>
+                        </svg>
+                    </div>
+                    <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                        <h3 class="text-sm">Professional SEO Design</h3>
+                        <p>Website optimization for search engines with the latest Google algorithms to increase ranking ...</p>
+                        <button onclick="about_card_1()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show More</button>
+                    </div>
+
+                </div>
+                <!--    card-1-modal-->
+                <div id="modal-about-us-1" class="duration-1000 opacity-0 invisible modal-about-us">
+
+                    <div class="modal-about-us div flex flex-col items-center justify-center gap-7 h-60 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                        <div>
+                            <svg class="bg-blue-600 p-3.5 rounded-lg shadow border border-gray-900"
+                                 xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 16 16">
+                                <path fill="white"
+                                      d="M9.823 10.883a5.5 5.5 0 1 1 1.06-1.06l2.897 2.897a.75.75 0 1 1-1.06 1.06zM10.5 6.5a4 4 0 1 0-8 0a4 4 0 0 0 8 0"/>
+                            </svg>
+                        </div>
+                        <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                            <h3 class="modal-about-us-title font-bold text-xl">Professional SEO Design</h3>
+                            <p class="modal-about-us-text w-96 text-sm">Website optimization for search engines with the latest Google algorithms to increase ranking and organic traffic.</p>
+                            <button onclick="about_card_1()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show less</button>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!--    card2-->
+                <div class="div flex flex-col items-center justify-center gap-7 h-60 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                    <div>
+                        <svg class="bg-blue-600 p-3.5 rounded-lg shadow border border-gray-900"
+                             xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24">
+                            <g fill="none" stroke="white" stroke-width="1">
+                                <path stroke-width="1.5"
+                                      d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12s4.477 10 10 10c.842 0 2 .116 2-1c0-.609-.317-1.079-.631-1.546c-.46-.683-.917-1.359-.369-2.454c.667-1.333 1.778-1.333 3.482-1.333c.851 0 1.851 0 3.018-.167c2.101-.3 2.5-1.592 2.5-3.5Z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                      d="M7 15.002L7.009 15"/>
+                                <circle cx="9.5" cy="8.5" r="1.5" stroke-width="1.5"/>
+                                <circle cx="16.5" cy="9.5" r="1.5" stroke-width="1.5"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                        <h3 class="text-sm">Modern UI/UX Design</h3>
+                        <p>Creating unique user experiences and beautiful, intuitive user interfaces to attract and
+                            retain ...</p>
+                        <button onclick="about_card_2()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show More</button>
+                    </div>
+                </div>
+                <!--    card-2-modal-->
+                <div id="modal-about-us-2" class="duration-1000 opacity-0 invisible modal-about-us">
+
+                    <div class="modal-about-us div flex flex-col items-center justify-center gap-7 h-60 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                        <div>
+                            <svg class="bg-blue-600 p-3.5 rounded-lg shadow border border-gray-900"
+                                 xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 16 16">
+                                <path fill="white"
+                                      d="M9.823 10.883a5.5 5.5 0 1 1 1.06-1.06l2.897 2.897a.75.75 0 1 1-1.06 1.06zM10.5 6.5a4 4 0 1 0-8 0a4 4 0 0 0 8 0"/>
+                            </svg>
+                        </div>
+                        <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                            <h3 class="modal-about-us-title font-bold text-xl">Modern UI/UX Design</h3>
+                            <p class="modal-about-us-text w-80 text-sm">Creating unique user experiences and beautiful, intuitive user interfaces to attract and retain users.</p>
+                            <button onclick="about_card_2()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show less</button>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!--    card3-->
+                <div class="div flex flex-col items-center justify-center gap-7 h-60 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                    <div>
+                        <svg class="bg-blue-600 p-3 rounded-lg shadow border border-gray-900"
+                             xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24">
+                            <mask id="SVGb0TUNbvy">
+                                <path fill="none" stroke="#fff" stroke-dasharray="56" stroke-dashoffset="56"
+                                      stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                      d="M5 19v0c-0.3 0 -0.59 -0.15 -0.74 -0.41c-0.8 -1.34 -1.26 -2.91 -1.26 -4.59c0 -4.97 4.03 -9 9 -9c4.97 0 9 4.03 9 9c0 1.68 -0.46 3.25 -1.26 4.59c-0.15 0.26 -0.44 0.41 -0.74 0.41Z">
+                                    <animate fill="freeze" attributeName="stroke-dashoffset" dur="0.6s" values="56;0"/>
+                                </path>
+                                <g transform="rotate(-100 12 14)">
+                                    <path d="M12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14Z">
+                                        <animate fill="freeze" attributeName="d" begin="0.4s" dur="0.2s"
+                                                 values="M12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14Z;M16 14C16 16.21 14.21 18 12 18C9.79 18 8 16.21 8 14C8 11.79 12 0 12 0C12 0 16 11.79 16 14Z"/>
+                                    </path>
+                                    <path fill="#fff"
+                                          d="M12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14Z">
+                                        <animate fill="freeze" attributeName="d" begin="0.4s" dur="0.2s"
+                                                 values="M12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14C12 14 12 14 12 14Z;M14 14C14 15.1 13.1 16 12 16C10.9 16 10 15.1 10 14C10 12.9 12 4 12 4C12 4 14 12.9 14 14Z"/>
+                                    </path>
+                                    <animateTransform attributeName="transform" begin="0.4s" dur="6s"
+                                                      repeatCount="indefinite" type="rotate"
+                                                      values="-100 12 14;45 12 14;45 12 14;45 12 14;20 12 14;10 12 14;0 12 14;35 12 14;45 12 14;55 12 14;50 12 14;15 12 14;-20 12 14;-100 12 14"/>
+                                </g>
+                            </mask>
+                            <rect width="24" height="24" fill="white" mask="url(#SVGb0TUNbvy)"/>
+                        </svg>
+                    </div>
+                    <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                        <h3 class="text-sm">Optimized & Fast Design</h3>
+                        <p>Implementation of high-speed and optimized websites to improve conversion rates and ...</p>
+                        <button onclick="about_card_3()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show More</button>
+                    </div>
+
+                </div>
+                <!--    card-3-modal-->
+                <div id="modal-about-us-3" class="duration-1000 opacity-0 invisible modal-about-us">
+
+                    <div class="modal-about-us div flex flex-col items-center justify-center gap-7 h-60 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                        <div>
+                            <svg class="bg-blue-600 p-3.5 rounded-lg shadow border border-gray-900"
+                                 xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 16 16">
+                                <path fill="white"
+                                      d="M9.823 10.883a5.5 5.5 0 1 1 1.06-1.06l2.897 2.897a.75.75 0 1 1-1.06 1.06zM10.5 6.5a4 4 0 1 0-8 0a4 4 0 0 0 8 0"/>
+                            </svg>
+                        </div>
+                        <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                            <h3 class="modal-about-us-title font-bold text-xl">Professional SEO Design</h3>
+                            <p class="modal-about-us-text w-96 text-sm">Implementation of high-speed and optimized websites to improve conversion rates and reduce bounce rates and design.</p>
+                            <button onclick="about_card_3()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show less</button>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!--    card4-->
+                <div class="div flex flex-col items-center justify-center gap-7 h-60 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                    <div>
+                        <svg class="bg-blue-600 p-3 rounded-lg shadow border border-gray-900"
+                             xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24">
+                            <path fill="white"
+                                  d="M12 2C6.486 2 2 6.486 2 12v4.143C2 17.167 2.897 18 4 18h1a1 1 0 0 0 1-1v-5.143a1 1 0 0 0-1-1h-.908C4.648 6.987 7.978 4 12 4s7.352 2.987 7.908 6.857H19a1 1 0 0 0-1 1V18c0 1.103-.897 2-2 2h-2v-1h-4v3h6c2.206 0 4-1.794 4-4c1.103 0 2-.833 2-1.857V12c0-5.514-4.486-10-10-10"/>
+                        </svg>
+                    </div>
+                    <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                        <h3 class="text-sm">6 Months Free Support</h3>
+                        <p>Providing specialized support for 6 months after project delivery to ensure flawless website
+                            ...</p>
+                        <button onclick="about_card_4()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show More</button>
+                    </div>
+
+                </div>
+                <!--    card-4-modal-->
+                <div id="modal-about-us-4" class="duration-1000 opacity-0 invisible modal-about-us">
+
+                    <div class="modal-about-us div flex flex-col items-center justify-center gap-7 h-60 bg-gray-100 rounded-sm shadow shadow-black px-5">
+
+                        <div>
+                            <svg class="bg-blue-600 p-3.5 rounded-lg shadow border border-gray-900"
+                                 xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 16 16">
+                                <path fill="white"
+                                      d="M9.823 10.883a5.5 5.5 0 1 1 1.06-1.06l2.897 2.897a.75.75 0 1 1-1.06 1.06zM10.5 6.5a4 4 0 1 0-8 0a4 4 0 0 0 8 0"/>
+                            </svg>
+                        </div>
+                        <div class="pl-3 flex flex-col items-center justify-center gap-5 text-xs">
+                            <h3 class="modal-about-us-title font-bold text-xl">6 Months Free Support</h3>
+                            <p class="modal-about-us-text w-96 text-sm">Providing specialized support for 6 months after project delivery to ensure flawless website performance.</p>
+                            <button onclick="about_card_4()" class="bg-gray-800 text-gray-200 text-black p-2 rounded-sm">Show less</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <!--    portfolio-->
+
+    <section id="portfolio" class="flex flex-col items-center justify-center gap-10">
+
+        <!--        top text-->
+        <div>
+            <h1 class="text-3xl font-bold text-center text-gray-700 mb-2 underline">Portfolio</h1>
+            <p class="text-center text-gray-600 mb-12">A collection of my recent projects and works</p>
+        </div>
+
+        <!--        CARD-->
+        <div class="flex items-center justify-evenly w-screen px-20 gap-10">
+
+            <!--    portfolio card1-->
+
+            <div class="card bg-white pb-7 rounded-2xl shadow-xl transition-all duration-300 hover:shadow-2xl">
+                <div>
+                    <img class="h-44 rounded-t-2xl w-full" src="../image/dashboard.jpg" alt="">
+                </div>
+
+                <div class="mt-5">
+                    <h3 class="pl-5 text-xl font-bold text-gray-800">Financial Dashboard</h3>
+                    <p class="pl-5 text-gray-600 mb-4">Interactive dashboard with real-time analytics.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-7 pl-5">
+                    <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">React</span>
+                    <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">D3.js</span>
+                    <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">GraphQL</span>
+                </div>
+
+                <div>
+                    <a class="mx-5 block bg-blue-600 hover:bg-blue-700 text-white text-center py-3 px-4 rounded-lg transition-all duration-300"
+                       href="#">
+                        View project
+                    </a>
+                </div>
+
+            </div>
+
+            <!--    portfolio card2-->
+
+            <div class="card bg-white pb-7 rounded-2xl shadow-xl transition-all duration-300 hover:shadow-2xl">
+                <div>
+                    <img class="h-44 rounded-t-2xl w-full" src="../image/music.png" alt="">
+                </div>
+
+                <div class="mt-5">
+                    <h3 class="pl-5 text-xl font-bold text-gray-800">Music streaming</h3>
+                    <p class="pl-5 text-gray-600 mb-4">Premium music experience with curated playlists.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-7 pl-5">
+                    <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Vue.js</span>
+                    <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">Firebase</span>
+                    <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full"> Web API</span>
+                </div>
+
+                <div>
+                    <a class="mx-5 block bg-blue-600 hover:bg-blue-700 text-white text-center py-3 px-4 rounded-lg transition-all duration-300"
+                       href="#">
+                        View project
+                    </a>
+                </div>
+
+            </div>
+
+            <!--    portfolio card3-->
+
+            <div class="card bg-white pb-7 rounded-2xl shadow-xl transition-all duration-300 hover:shadow-2xl">
+                <div>
+                    <img class="h-44 rounded-t-2xl w-full" src="../image/task-management.jpg" alt="">
+                </div>
+
+                <div class="mt-5">
+                    <h3 class="pl-5 text-xl font-bold text-gray-800">Task Management App</h3>
+                    <p class="pl-5 text-gray-600 mb-4">Streamline your workflow with intuitive task organization.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-7 pl-5">
+                    <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">React</span>
+                    <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full"> Native</span>
+                    <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">TypeScript</span>
+                </div>
+
+                <div>
+                    <a class="mx-5 block bg-blue-600 hover:bg-blue-700 text-white text-center py-3 px-4 rounded-lg transition-all duration-300"
+                       href="#">
+                        View project
+                    </a>
+                </div>
+
+            </div>
+
+            <!--    portfolio card4-->
+
+            <div class="card bg-white pb-7 rounded-2xl shadow-xl transition-all duration-300 hover:shadow-2xl">
+                <div>
+                    <img class="h-44 rounded-t-2xl w-full" src="../image/travel.png" alt="">
+                </div>
+
+                <div class="mt-7">
+                    <h3 class="pl-5 text-xl font-bold text-gray-800">Travel Blog Platform</h3>
+                    <p class="pl-5 text-gray-600 mb-4">Share your adventures with a beautiful travel blog.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-7 pl-5">
+                    <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Gatsby</span>
+                    <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">Contentful</span>
+                    <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">Netlify</span>
+                </div>
+
+                <div>
+                    <a class="mx-5 block bg-blue-600 hover:bg-blue-700 text-white text-center py-3 px-4 rounded-lg transition-all duration-300"
+                       href="#">
+                        View project
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--    Services-->
+
+    <section id="services" class="mt-10">
+
+        <div>
+            <h1 class="text-3xl font-bold text-center text-gray-700 mb-2 underline">Services</h1>
+            <p class="service text-center text-gray-600 mb-12">A collection of our projects and works services</p>
+        </div>
+
+        <div class="w-screen flex items-center justify-around gap-60">
+
+            <!--            card-->
+
+            <div class="flex flex-col items-center justify-around gap-16 pl-20">
+                <!--            card1-->
+                <div class="flex flex-col gap-5 w-96">
+                    <h3 class="title text-3xl font-bold">UI/UX Design</h3>
+                    <div class="service-text flex flex-col gap-2">
+                        <p>Creative UI/UX design for website an application.</p>
+                        <p class="text-gray-800">By designing standard and beautiful user <br> experiences, your users
+                            will stay on your <br> site longer and conversions will increase.</p>
+                    </div>
+                    <a class="service-button1 w-32 flex pl-6 bg-blue-700 text-white px-4 py-2 rounded-sm text-sm duration-300 hover:bg-blue-800"
+                       href="#">Get a Quote</a>
+                </div>
+
+                <!--        card2-->
+                <div class="flex flex-col gap-3 w-96">
+                    <h3 class="title text-3xl font-bold">SEO Services</h3>
+                    <div class="service-text flex flex-col gap-2">
+                        <p>Optimize your website for better search engine ranking.</p>
+                        <p class="text-gray-800">By optimizing your website for search engines, you'll<br> see an
+                            increase in your Google ranking and more<br> organic traffic.</p>
+                    </div>
+                    <a class="service-button bg-blue-700 w-40 flex pl-7 text-white px-4 py-2 rounded-sm text-sm duration-300 hover:bg-blue-800"
+                       href="#">Request a Quote</a>
+                </div>
+
+            </div>
+
+            <!--            image-->
+            <div>
+                <img class="image-service" src="../image/services.png" alt="">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--    contact-->
+
+    <section id="contact" class="contact mt-24 flex flex-col items-center">
+
+        <div>
+            <h1 class="text-3xl font-bold text-center text-gray-700 mb-10 underline">Contact</h1>
+        </div>
+
+        <div class="flex items-center justify-evenly w-screen">
+
+            <!--    our contact-->
+            <div class="pb-10 grid our-contact gap-7 place-items-center">
+
+                <div class="grid gap-3">
+
+                    <div class="border-b border-black w-72">
+                        <strong>office address:</strong>
+                        <p class="text-sm text-gray-900 pb-1"> Iran</p>
+                    </div>
+
+                    <div class="border-b border-black w-72">
+                        <strong>Phone Number:</strong>
+                        <p class="text-sm text-gray-900 pb-1">09123456789</p>
+                    </div>
+
+                    <div class="border-b border-black w-72">
+                        <strong>Email:</strong>
+                        <p class="text-sm text-gray-900 pb-1">Web-developer@gmail.com</p>
+                    </div>
+
+                </div>
+
+                <div class="flex gap-2.5">
+                    <div class="text black duration-500 hover:text-blue-800">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 448 512"><path fill="currentColor" d="M357.2 48h70.6L273.6 224.2L455 464H313L201.7 318.6L74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+                    </div>
+                    <div class="text black duration-500 hover:text-blue-800">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24"><circle cx="17" cy="7" r="1.5" fill="currentColor" fill-opacity="0"><animate fill="freeze" attributeName="fill-opacity" begin="1.3s" dur="0.15s" values="0;1"/></circle><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path stroke-dasharray="72" stroke-dashoffset="72" d="M16 3c2.76 0 5 2.24 5 5v8c0 2.76 -2.24 5 -5 5h-8c-2.76 0 -5 -2.24 -5 -5v-8c0 -2.76 2.24 -5 5 -5h4Z"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.6s" values="72;0"/></path><path stroke-dasharray="28" stroke-dashoffset="28" d="M12 8c2.21 0 4 1.79 4 4c0 2.21 -1.79 4 -4 4c-2.21 0 -4 -1.79 -4 -4c0 -2.21 1.79 -4 4 -4"><animate fill="freeze" attributeName="stroke-dashoffset" begin="0.7s" dur="0.6s" values="28;0"/></path></g></svg>
+                    </div>
+                    <div class="text black duration-500 hover:text-blue-800">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"/></svg>
+                    </div>
+                    <div class="text black duration-500 hover:text-blue-800">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19c-.14.75-.42 1-.68 1.03c-.58.05-1.02-.38-1.58-.75c-.88-.58-1.38-.94-2.23-1.5c-.99-.65-.35-1.01.22-1.59c.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02c-.09.02-1.49.95-4.22 2.79c-.4.27-.76.41-1.08.4c-.36-.01-1.04-.2-1.55-.37c-.63-.2-1.12-.31-1.08-.66c.02-.18.27-.36.74-.55c2.92-1.27 4.86-2.11 5.83-2.51c2.78-1.16 3.35-1.36 3.73-1.36c.08 0 .27.02.39.12c.1.08.13.19.14.27c-.01.06.01.24 0 .38"/></svg>
+                    </div>
+                    <div class="text black duration-500 hover:text-blue-800">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01m-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18l-3.12.82l.83-3.04l-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24c2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81c-.23-.08-.39-.12-.56.12c-.17.25-.64.81-.78.97c-.14.17-.29.19-.54.06c-.25-.12-1.05-.39-1.99-1.23c-.74-.66-1.23-1.47-1.38-1.72c-.14-.25-.02-.38.11-.51c.11-.11.25-.29.37-.43s.17-.25.25-.41c.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31c-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74c.59.26 1.05.41 1.41.52c.59.19 1.13.16 1.56.1c.48-.07 1.47-.6 1.67-1.18c.21-.58.21-1.07.14-1.18s-.22-.16-.47-.28"/></svg>
+                    </div>
+                    <div class="text black duration-500 hover:text-blue-800">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24"><path fill="currentColor" d="M22.46 6c-.77.35-1.6.58-2.46.69c.88-.53 1.56-1.37 1.88-2.38c-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29c0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15c0 1.49.75 2.81 1.91 3.56c-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.2 4.2 0 0 1-1.93.07a4.28 4.28 0 0 0 4 2.98a8.52 8.52 0 0 1-5.33 1.84q-.51 0-1.02-.06C3.44 20.29 5.7 21 8.12 21C16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56c.84-.6 1.56-1.36 2.14-2.23"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <!--    input contact-->
+            <div class=" input-contact grid gap-2.5">
+
+                <div class="grid gap-3">
+
+                    <div class="flex gap-1">
+
+                        <label>
+                            <input class="text-gray-200 contact h-12 bg-gray-800 rounded-sm pl-2 text-xs" type="text" placeholder="Name">
+                        </label>
+
+                        <label>
+                            <input class="text-gray-200 contact h-12 bg-gray-800 rounded-sm pl-2 text-xs" type="email" placeholder="Email or Phone">
+                        </label>
+
+                    </div>
+
+                    <label>
+                        <textarea class="text-gray-200 contact1 h-44 bg-gray-800 rounded-sm pl-2 pt-3 text-xs">Your Massage</textarea>
+                    </label>
+                </div>
+
+                <div class="bg-blue-600 w-32 text-center text-sm text-gray-100 p-2 rounded-sm duration-500 hover:bg-blue-800">
+                    <a href="#">Send Massage</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--    footer-->
+
+    <footer class="footer flex items-center justify-center bg-black text-gray-200 w-screen h-16">
+        <strong>©2024. All Right Reserved Built by <span class="text-blue-800">Arshia Pedram</span>.</strong>
+    </footer>
+
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>

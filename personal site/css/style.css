@@ -1,0 +1,422 @@
+* {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background-color: darkblue;
+    color: whitesmoke;
+}
+
+body {
+    background-color: #e4e2de;
+}
+
+.section {
+    width: 95vw;
+    height: 42rem;
+}
+
+.div {
+    width: 21vw;
+    height: 15rem;
+}
+
+.card {
+    width: 19vw;
+}
+
+.contact {
+    width: 25vw;
+    outline: none;
+}
+
+.contact1 {
+    width: 50.3vw;
+    outline: none;
+}
+
+#Home, #About-us, #contact, #services, #portfolio {
+    scroll-margin-top: 7rem;
+}
+
+.modal-about-us {
+    width: 60vw;
+    height: 25rem;
+    position: fixed;
+    top: 10rem;
+}
+
+#sign-in {
+    min-width: 20rem;
+}
+
+
+/* ===============================
+   GLOBAL FIXES
+================================ */
+
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #e4e2de;
+    overflow-x: hidden;
+}
+
+.section {
+    width: 95vw;
+    min-height: 42rem;
+}
+
+.div {
+    width: 21vw;
+    min-height: 15rem;
+}
+
+.card {
+    width: 19vw;
+}
+
+.contact {
+    width: 25vw;
+    outline: none;
+}
+
+.contact1 {
+    width: 50vw;
+    outline: none;
+}
+
+.modal-about-us {
+    width: 60vw;
+    height: auto;
+    position: fixed;
+    top: 10rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 50;
+}
+
+#Home,
+#About-us,
+#contact,
+#services,
+#portfolio {
+    scroll-margin-top: 7rem;
+}
+
+#sign-in {
+    min-width: 20rem;
+}
+
+/* ===============================
+   TABLET (641px → 1024px)
+================================ */
+
+@media (max-width: 1024px) {
+
+    .div {
+        width: 45vw;
+        min-height: auto;
+    }
+
+    .card {
+        width: 45vw;
+    }
+
+    .about-card {
+        flex-wrap: wrap;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+
+    .contact {
+        width: 40vw;
+    }
+
+    .contact1 {
+        width: 85vw;
+    }
+
+    #portfolio > div:last-child {
+        flex-wrap: wrap;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+
+    #services > div:last-child {
+        gap: 4rem;
+        padding: 0 2rem;
+    }
+
+    #services img {
+        max-width: 45vw;
+    }
+}
+
+/* ===============================
+   MOBILE (≤ 640px)
+================================ */
+
+@media (max-width: 640px) {
+
+    /* HEADER */
+    header {
+        padding: 1rem;
+    }
+
+    .header-a {
+        display: none;
+    }
+
+    .responsive-header-svg {
+        display: block;
+    }
+
+    /* SECTIONS */
+    .section {
+        width: 95vw;
+        min-height: auto;
+        padding: 2rem 1rem;
+    }
+
+    /* HOME */
+    .home-name {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    /* ABOUT */
+    .about-card {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .div {
+        width: 90vw;
+        min-height: auto;
+    }
+
+    .modal-about-us {
+        width: 90vw;
+        top: 4rem;
+    }
+
+    /* PORTFOLIO */
+    #portfolio > div:last-child {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .card {
+        width: 90vw;
+    }
+
+    /* SERVICES */
+    #services > div:last-child {
+        flex-direction: column;
+        gap: 3rem;
+        padding: 0;
+    }
+
+    #services img {
+        width: 90vw;
+    }
+
+    #services .w-96 {
+        width: 90vw;
+    }
+
+    /* CONTACT */
+    #contact > div:last-child {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .contact {
+        width: 90vw;
+    }
+
+    .contact1 {
+        width: 90vw;
+    }
+
+    /* SIGN IN MODAL */
+    #sign-in {
+        width: 90vw;
+        top: 5rem;
+    }
+
+    /* FOOTER */
+    footer {
+        text-align: center;
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .section{
+        display: none;
+    }
+    .Home-responsive{
+        display: flex;
+        height: 30rem;
+        width: 80vw;
+    }
+}
+
+@media (max-width: 1000px) {
+    .top1 {
+        font-size: .7rem;
+    }
+    .image-service{
+        display: none;
+    }
+    .Home-responsive{
+        display: flex;
+        height: 30rem;
+        width: 80vw;
+    }
+    .section{
+        display: none;
+    }
+}
+@media (max-width: 900px) {
+    .Home-responsive{
+        display: flex;
+        height: 20rem;
+        width: 80vw;
+    }
+    .section{
+        display: none;
+    }
+}
+@media (max-width: 650px) {
+    .footer{
+        font-size: .7rem;
+        font-weight: normal;
+    }
+    .top2{
+        display: none;
+    }
+    .top11{
+        /*font-size: .5rem;*/
+        width: 20rem;
+    }
+    .Home-responsive{
+        display: flex;
+        height: 15rem;
+        width: 80vw;
+    }
+    .section{
+        display: none;
+    }
+}
+@media (max-width: 390px) {
+    .home-button{
+        font-size: .6rem;
+    }
+}
+@media (max-width: 420px) {
+    .home-button{
+        padding: .3rem 0;
+        height: 2rem;
+        font-size: .8rem;
+    }
+    .service{
+        font-size: .8rem;
+    }
+    .title{
+        font-size: 1rem;
+    }
+    .service-text{
+        font-size: .75rem;
+    }
+    .service-button{
+        padding: .5rem 1rem;
+        font-size: .8rem;
+        width: 8rem;
+    }
+    .service-button1{
+        padding: .5rem 1rem;
+        font-size: .8rem;
+        width: 6.5rem;
+    }
+    .contact{
+        margin-bottom: -3rem;
+        margin-top: -2rem;
+    }
+    .Home-responsive{
+        display: flex;
+        height: 10rem;
+        width: 80vw;
+    }
+    .home-name{
+        font-size: 1.5rem;
+    }
+    .section{
+        display: none;
+    }
+}
+@media (max-width: 1030px) {
+    .input-contact{
+        display: none;
+    }
+    .our-contact{
+        width: 80vw;
+    }
+    .border-b{
+        width: 70vw;
+    }
+}
+@media (max-width: 415px) {
+    .sign-in{
+        width: 25rem;
+        padding: 1.5rem 0;
+    }
+    .google , .input1 ,.input2{
+        padding: 0;
+        width: 17rem;
+        height: 2.7rem;
+        font-size: .8rem;
+    }
+    .input1{
+        padding-left: 1rem;
+        font-size: .8rem;
+    }
+    .or{
+        width: 8rem;
+    }
+    .feedback{
+        margin-top: -1rem;
+        font-size: .9rem;
+    }
+    .middle-text{
+        font-size: .7rem;
+    }
+}
+@media (max-width: 1025px) {
+    .modal-about-us{
+        padding: 1rem 0;
+        box-shadow: 0 0 3px black;
+        border-radius: .3rem;
+    }
+    .modal-about-us-title {
+        font-size: .8rem;
+    }
+    .modal-about-us-text{
+        font-size: .7rem;
+        width:40vw;
+    }
+}
+@media (max-width: 641px) {
+    .modal-about-us{
+        padding: 1rem 0;
+        width: 80vw;
+    }
+    .modal-about-us-text{
+        font-size: .7rem;
+        width:70vw;
+    }
+}
